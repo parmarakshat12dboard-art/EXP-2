@@ -1,0 +1,68 @@
+
+body {
+  background: linear-gradient(135deg, #cce5ff, #e6f7ff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+
+.card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 320px;
+  border: 2px solid #3399ff;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.balance {
+  font-size: 36px;
+  font-weight: bold;
+  color: #2ecc71;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #2ecc71;
+  padding-bottom: 10px;
+}
+
+
+.btn {
+  padding: 15px;
+  margin: 10px 0;
+  width: 100%;
+  font-size: 18px;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease, border 0.3s ease;
+  border: 2px solid transparent;
+}
+
+
+.deposit {
+  background-color: #27ae60;
+  border-color: #1e8449;
+}
+
+.deposit:hover {
+  background-color: #1e8449;
+}
+
+.withdraw {
+  background-color: #e74c3c;
+  border-color: #c0392b;
+}
+
+.withdraw:hover {
+  background-color: #c0392b;
+}
